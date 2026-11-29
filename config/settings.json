@@ -1,0 +1,12 @@
+{
+  "package": "Wan 2.1 Video AI Local ComfyUI Installer",
+  "version": "v3.6.1",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
